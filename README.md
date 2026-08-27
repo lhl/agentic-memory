@@ -169,6 +169,7 @@ Root-level critical analyses intended for synthesis work. These reference the su
 | TsinghuaC3I / Awesome-Memory-for-Agents | https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents | ~150 papers grouped by Personalization / Learning-from-Experience / Long-Horizon / Surveys / Benchmarks |
 | AgentMemoryWorld / Awesome-Agent-Memory | https://github.com/AgentMemoryWorld/Awesome-Agent-Memory | Backs the "Rethinking Memory Mechanisms of Foundation Agents" survey ([arXiv:2602.06052](https://arxiv.org/abs/2602.06052)); broadest scope — open/closed-source products, surveys, benchmarks, nonparametric + parametric memory, agent evolution, context engineering, cognitive science |
 | TeleAI-UAGI / Awesome-Agent-Memory | https://github.com/TeleAI-UAGI/Awesome-Agent-Memory | Companion list to TeleMem ([arXiv:2601.06037](https://arxiv.org/abs/2601.06037)) |
+| sir-ad / awesome-memory | https://github.com/sir-ad/awesome-memory | Cross-disciplinary catalog of agent and LLM memory systems, surveys, benchmarks, cognitive architectures, biological foundations, and retrieval infrastructure; 226 linked resources with a [searchable generated index](https://sir-ad.github.io/awesome-memory/) |
 
 ## File Tree
 
